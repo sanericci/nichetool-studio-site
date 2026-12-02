@@ -48,6 +48,14 @@
     "cover_url": "https://raw.githubusercontent.com/sanericci/nichetool-studio-site/main/products/pod-batch-export/cover.png"
   },
   {
+    "slug": "paddleforge-canoe-paddle-template-tool",
+    "name": "PaddleForge — Custom Canoe Paddle Template Generator",
+    "summary": "Size a canoe paddle to your own body and print a full-size, tiled bandsaw template — not just a fixed-size plan or a single length number.",
+    "price": "$24",
+    "url": "https://sanericci.gumroad.com/l/vmbagu",
+    "cover_url": "https://raw.githubusercontent.com/sanericci/nichetool-studio-site/main/products/paddleforge-canoe-paddle-template-tool/cover.png"
+  },
+  {
     "slug": "scrollsmith-blacksmith-scroll-template-tool",
     "name": "ScrollSmith — Custom Blacksmith Scroll & Spiral Template Generator",
     "summary": "Generate custom blacksmith scroll and S-scroll spiral templates from your own measurements, with an exact bar-stock length estimate and a full-scale printable bending template.",
